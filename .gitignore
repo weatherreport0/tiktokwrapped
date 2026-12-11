@@ -1,0 +1,6 @@
+# личные архивы TikTok не должны попадать в репозиторий
+*.zip
+TikTok_Data*
+user_data*.json
+preview/
+.claude/
